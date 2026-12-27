@@ -1,2 +1,3 @@
-# rooftop-winter-city
-3D art and assets for rooftop-winter-city design for Novabean studios
+# Rooftop Winter City images (NovaBean Studios)
+Image files for the Rooftop Winter City stream widget. Served through jsDelivr:
+https://cdn.jsdelivr.net/gh/novabeanstudios/rooftop-winter-city@main/img/
